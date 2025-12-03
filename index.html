@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div id="user-display"></div>
+        <h1>🛍️ MyShop</h1>
+        <div class="header-right">
+            <nav>
+                <a href="home.html">Home</a>
+               
+               
+                <a href="mobiles.html">mobiles</a>
+                <a href="watches.html">watches</a>
+                <a href="sports.html">sports</a>
+                
+                <a href="cart.html">🛒Cart</a>
+
+            </nav>
+            <button id="login-btn" class="login-btn" onclick="location.href='login.html'">Login</button>
+        </div>
+    </header>
+    <section class="main">
+        <h2>Welcome to MyShop!</h2>
+        <p>Your one-stop shop for all your needs.</p>
+        <a href="mobiles.html" class="btn">Shop Now</a>
+ 
+    </section>
+     <section class="choose">
+        <h1>Why Choose Us?</h1>
+        <ul>
+            ✔ Wide Range of Products<br>
+            ✔ Secure Payment Options<br>
+            ✔ Fast and Reliable Shipping<br>
+            ✔ Excellent Customer Service<br>
+            ✔ Easy Returns and Refunds<br>
+            ✔ Exclusive Deals and Discounts<br>
+            ✔ User-Friendly Interface<br>
+            ✔ 24/7 Customer Support<br>
+        </ul>
+     </section>
+    <footer>
+       <p>© 2025 MyShop. All rights reserved.</p>
+    </footer>
+<script>
+    let user =localStorage.getItem("loginUser");
+
+    if (user) {
+        document.getElementById("user-display").innerText= "welcome,  "+user;
+    }
+
+
+    </body>
+    </html>
